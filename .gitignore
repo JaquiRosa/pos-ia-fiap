@@ -1,0 +1,45 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Ambientes e configurações locais
+.env
+.env.*
+!.env.example
+.vscode/
+
+# Distribuição de pacotes Python
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Códigos de recuperação e credenciais
+PyPI-Recovery-Codes*.txt
+
+# Ambientes virtuais Python
+env/
+.venv/
+**/env/
+**/.venv/
+
+# Arquivos temporários
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Configurações locais
+.vscode/
+.env
